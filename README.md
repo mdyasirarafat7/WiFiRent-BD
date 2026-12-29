@@ -1,6 +1,8 @@
 # WiFiRent BD - Wi-Fi Rental Marketplace
 
-**IMPORTANT: This is a DEMO-ONLY system using internal virtual credits. No real payment gateways are integrated. No real money is involved. Demo credits cannot be withdrawn or redeemed for cash.**
+**IMPORTANT: This is a DEMO-ONLY system using internal virtual credits. No real payment gateways are integrated. No real money is involved. Demo credits cannot be withdrawn or redeemed for cash.
+This Project is incomplete and made with help of AI agents.
+**
 
 WiFiRent BD is a marketplace where people with existing home broadband connections can offer paid internet access to nearby customers through a managed Wi-Fi gateway.
 
